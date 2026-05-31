@@ -1,0 +1,15 @@
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Firmware/build artifacts
+*.bin
+*.elf
+*.hex
+*.map
+*.uf2
+*.a
+*.o
+*.d
